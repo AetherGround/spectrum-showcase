@@ -1,0 +1,42 @@
+name: Request a demo or trial
+description: See Spectrum on your own case, or try it on your own machine.
+title: "Demo request: "
+labels: ["demo request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are **public**. Do not post confidential filing details, coordination data or personal contact
+        details: describe your case in general terms and we will continue privately.
+  - type: input
+    id: org
+    attributes:
+      label: Organisation
+      placeholder: Operator, administration, consultancy, university…
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: What do you want to do?
+      options:
+        - Protect our GSO network from new NGSO filings
+        - Get our NGSO system filed
+        - Both
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: Your case, in general terms
+      placeholder: Bands, number of earth stations, constellation size, timeline…
+  - type: dropdown
+    id: how
+    attributes:
+      label: How would you run it?
+      options:
+        - Desktop app
+        - Our own server (Docker)
+        - Our own cluster (Kubernetes)
+        - Not sure yet
