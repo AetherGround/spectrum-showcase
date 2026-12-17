@@ -4,7 +4,8 @@ ITU Article 22 compliance for satellite operators: protect the
 geostationary links you have, and get your own constellation filed. Spectrum
 runs the Radiocommunication Bureau's examination methods (Rec. ITU-R S.1503-4
 and BR practice) on your own machine, and its verdicts match the BR's on
-**189 of 190 published examination runs across 11 filings**.
+**375 of 376 published down-link examination runs across 21 filings**,
+and on 13 of 13 up-link runs across 6 filings.
 
 ![Protect what I have: three earth stations, two new filings, a plain answer](docs/demo.gif)
 
@@ -50,9 +51,11 @@ Both journeys, start to finish:
 
 Every engine change is compared with the BR's own published examinations: the
 verdict, and the EPFD level at each percentage of time. Today our verdict
-agrees on 189 of 190 runs (11 filings), and the remaining run is documented
-with its cause under study. Quick checks are labelled as screening; only
-full-length runs are offered as evidence for an administration or the BR.
+agrees on 375 of 376 down-link runs (21 filings, all at the BR's full run
+length) and 13 of 13 up-link runs (6 filings). The remaining run is documented
+with its cause under study; our verdict there is the stricter one. Quick checks
+are labelled as screening; only full-length runs are offered as evidence for an
+administration or the BR.
 
 ## Where it runs
 
